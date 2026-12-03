@@ -344,5 +344,5 @@ window.LANG_EN = {
 
   "f.note": "Skills portfolio, step 1 · ESAIP ING4 · 2026 – 2027",
   "f.top": "Back to top ↑",
-  "f.made": "Made with Claude"
+  "f.made": "In collaboration with Claude"
 };

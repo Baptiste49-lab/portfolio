@@ -344,5 +344,5 @@ window.LANG_ES = {
 
   "f.note": "Portafolio de competencias, etapa 1 · ESAIP ING4 · 2026 – 2027",
   "f.top": "Volver arriba ↑",
-  "f.made": "Hecho con Claude"
+  "f.made": "En colaboración con Claude"
 };
